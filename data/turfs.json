@@ -1,0 +1,45 @@
+[
+  {
+    "id": "turf1",
+    "name": "GreenField Turf",
+    "rating": 4.6,
+    "address": "Sector 21, Delhi",
+    "banner": "../assets/banner.jpg",
+    "pricePerHour": 1200,
+    "about": "Premium synthetic turf with night lights, changing rooms and trained staff.",
+    "timings": {
+      "Mon": "06:00 AM - 10:00 PM",
+      "Tue": "06:00 AM - 10:00 PM",
+      "Wed": "06:00 AM - 10:00 PM",
+      "Thu": "06:00 AM - 10:00 PM",
+      "Fri": "06:00 AM - 10:00 PM",
+      "Sat": "06:00 AM - 11:00 PM",
+      "Sun": "06:00 AM - 11:00 PM"
+    },
+    "amenities": [
+      "Parking",
+      "Locker Rooms",
+      "Showers",
+      "Cafeteria",
+      "Night Lights"
+    ],
+    "sports": ["Football", "Cricket"],
+    "offers": ["10% off for students", "Book 3 hours get 15% off"],
+    "reviews": [
+      {
+        "id": "r1",
+        "name": "Aman",
+        "rating": 5,
+        "text": "Great turf and clean facilities."
+      },
+      {
+        "id": "r2",
+        "name": "Neha",
+        "rating": 4,
+        "text": "Good lighting for evening practice."
+      }
+    ],
+    "mapImage": "../assets/map-preview.jpg",
+    "phone": "+911234567890"
+  }
+]
